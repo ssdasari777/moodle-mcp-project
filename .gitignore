@@ -1,0 +1,7 @@
+moodle/
+moodle.zip
+__pycache__/
+*.log
+.env
+tokens.txt
+*.swp
